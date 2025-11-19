@@ -1,0 +1,8 @@
+{
+  "name": "Clutter Killer",
+  "description": "Transform scattered notes, images, and links into an auto-organized second brain with AI-generated summaries, mindmaps, and flashcards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
